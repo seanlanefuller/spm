@@ -1,0 +1,1 @@
+./spm -m 500000 -h 6 -order 8 -train story.txt -prompt "Anywhere has got to be a better place than here" -gen 50

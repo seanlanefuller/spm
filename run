@@ -1,0 +1,12 @@
+#./spm -m 500000 -h 6 -order 8 -train story.txt -eval story.txt
+
+#python3 spm.py --h 8 -m 2000000 -order 10 -gen 128 -load "saved" -prompt "A tall tree "
+python3 spm.py --h 8 -m 2000000 -gen 128 -order 16 -save "saved" -train ./data/fairytales.txt -prompt "A certain king had a beautiful garden"
+
+# Tips for running on a more powerful computer:
+# - Increase memory size (-m), e.g. -m 2000000 or higher for richer recall.
+# - Increase hash touches (--hashes), e.g. --hashes 8 or more for less noise.
+# - Try higher context order (-order), e.g. -order 10 or above for longer dependencies.
+# - Use a larger or more diverse training corpus.
+# - Experiment with different prompts and generation lengths.
+# - Consider batching or parallelization for training if you modify the code.
